@@ -1,0 +1,50 @@
+[
+  {
+    "source_name": "SEC Final Rules",
+    "jurisdiction": "US",
+    "title": "SEC Adopts Amendments to Climate-Related Disclosure Requirements",
+    "link": "https://www.sec.gov/rules/final/2026/climate-disclosure-amendments",
+    "published_at": "2026-06-15",
+    "raw_text": "The Securities and Exchange Commission today adopted amendments requiring registrants to disclose material climate-related risks, greenhouse gas emissions data for large accelerated filers, and governance processes for assessing climate risk. The rules take effect for fiscal years beginning on or after January 1, 2027, with a phased compliance schedule based on filer size. Large accelerated filers must comply first, followed by accelerated and smaller reporting companies in subsequent years."
+  },
+  {
+    "source_name": "FCA News",
+    "jurisdiction": "UK",
+    "title": "FCA Finalizes New Consumer Duty Reporting Requirements for Cross-Border Firms",
+    "link": "https://www.fca.org.uk/news/press-releases/consumer-duty-cross-border-2026",
+    "published_at": "2026-06-20",
+    "raw_text": "The Financial Conduct Authority has finalized new reporting obligations under the Consumer Duty for firms providing retail financial services to UK customers from overseas entities. Affected firms must submit their first annual Consumer Duty outcomes report by 31 March 2027. The FCA noted it will prioritize supervisory engagement with firms that fail to demonstrate adequate governance of cross-border customer outcomes."
+  },
+  {
+    "source_name": "RBI Press Releases",
+    "jurisdiction": "India",
+    "title": "RBI Revises Guidelines on Foreign Currency Exposure Limits for Corporates",
+    "link": "https://www.rbi.org.in/press/fcy-exposure-limits-2026",
+    "published_at": "2026-06-25",
+    "raw_text": "The Reserve Bank of India has revised guidelines governing permissible foreign currency exposure limits for large corporates with cross-border operations, effective immediately. Corporates exceeding the revised thresholds must submit a hedging compliance plan to their authorized dealer bank within 45 days. The RBI stated the change is intended to reduce systemic risk from unhedged currency exposure amid recent volatility."
+  },
+  {
+    "source_name": "ESMA News",
+    "jurisdiction": "EU",
+    "title": "ESMA Issues Guidance on AI Use in Investment Decision-Making",
+    "link": "https://www.esma.europa.eu/press-news/ai-guidance-2026",
+    "published_at": "2026-06-28",
+    "raw_text": "The European Securities and Markets Authority published guidance clarifying how existing MiFID II governance and suitability requirements apply to firms using artificial intelligence tools in investment decision-making processes. The guidance is non-binding but signals ESMA's supervisory expectations. Firms are encouraged to review AI governance frameworks ahead of a planned formal consultation later in 2026."
+  },
+  {
+    "source_name": "MAS News",
+    "jurisdiction": "Singapore",
+    "title": "MAS Announces Enhanced AML Due Diligence Requirements for Correspondent Banking",
+    "link": "https://www.mas.gov.sg/news/media-releases/2026/aml-correspondent-banking",
+    "published_at": "2026-06-30",
+    "raw_text": "The Monetary Authority of Singapore announced enhanced customer due diligence requirements for banks engaged in correspondent banking relationships, effective 1 September 2026. Banks must complete a risk reassessment of existing correspondent relationships and file an attestation of compliance with MAS by 30 November 2026. MAS indicated it will conduct targeted inspections of banks with significant correspondent banking exposure in early 2027."
+  },
+  {
+    "source_name": "Bank of England News",
+    "jurisdiction": "UK",
+    "title": "Bank of England Publishes Updated Stress Test Scenarios for 2027 Cycle",
+    "link": "https://www.bankofengland.co.uk/news/2026/stress-test-2027",
+    "published_at": "2026-07-01",
+    "raw_text": "The Bank of England published the macroeconomic scenarios that will be used in the 2027 annual concurrent stress testing exercise for major UK banks. The scenarios include a severe global downturn variant and a persistent inflation variant. Participating banks must submit stress test results by 30 April 2027, with the Bank publishing aggregate findings later that year."
+  }
+]

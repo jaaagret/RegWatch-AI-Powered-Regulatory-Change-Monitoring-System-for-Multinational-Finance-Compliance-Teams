@@ -1,0 +1,50 @@
+# Regulatory sources to monitor.
+# Add/remove entries here — no code changes needed.
+sources:
+  - name: "SEC Press Releases"
+    url: "https://www.sec.gov/news/pressreleases.rss"
+    jurisdiction: "US"
+
+  - name: "SEC Final Rules"
+    url: "https://www.sec.gov/rules/final.rss"
+    jurisdiction: "US"
+
+  - name: "FCA News"
+    url: "https://www.fca.org.uk/news/rss.xml"
+    jurisdiction: "UK"
+
+  - name: "Bank of England News"
+    url: "https://www.bankofengland.co.uk/rss/news"
+    jurisdiction: "UK"
+
+  - name: "ESMA News"
+    url: "https://www.esma.europa.eu/rss.xml"
+    jurisdiction: "EU"
+
+  - name: "RBI Press Releases"
+    url: "https://www.rbi.org.in/pressreleases_rss.xml"
+    jurisdiction: "India"
+
+  - name: "MAS News"
+    url: "https://www.mas.gov.sg/rss?category=news"
+    jurisdiction: "Singapore"
+
+# Maps a regulatory domain (as classified by the LLM) to internal business units
+# that should be notified. Customize this to match your org chart.
+business_unit_mapping:
+  tax: ["Tax", "Treasury"]
+  capital_markets: ["Treasury", "Legal", "Investor Relations"]
+  banking_regulation: ["Treasury", "Risk", "Compliance"]
+  data_privacy: ["Legal", "IT Security", "Compliance"]
+  esg_disclosure: ["Sustainability", "Investor Relations", "Legal"]
+  aml_kyc: ["Compliance", "Risk"]
+  consumer_protection: ["Legal", "Customer Operations"]
+  accounting_standards: ["Finance", "Controllership", "Audit"]
+  other: ["Compliance"]
+
+# Urgency levels the classifier can assign, with rough guidance used in the prompt
+urgency_levels:
+  Critical: "Immediate action required; compliance deadline under 30 days or enforcement action involved"
+  High: "Material impact; action required within 90 days"
+  Medium: "Relevant but no immediate deadline; monitor and plan"
+  Low: "Informational; no direct action required"
